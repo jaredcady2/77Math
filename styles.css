@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.container {
+    background: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
+    display: inline-block;
+}
+
+#question {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+#answer {
+    padding: 8px;
+    font-size: 1em;
+    width: 120px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#feedback {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
